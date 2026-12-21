@@ -1,0 +1,170 @@
+{
+  "risk_unit": 250.0,
+  "assumptions": {
+    "commission_per_side": 1.25,
+    "slippage_ticks_per_side": 1,
+    "note": "commission and slippage are stated assumptions, not a broker quote"
+  },
+  "instruments": [
+    {
+      "symbol": "NQ",
+      "name": "E-mini Nasdaq 100",
+      "dollars_per_point": 20.0,
+      "tick_size": 0.25,
+      "dollars_per_tick": 5.0,
+      "round_trip_cost": 12.5,
+      "cost_in_r_pct": 5.0,
+      "stop_points_at_1_contract": 11.88,
+      "stop_ticks_at_1_contract": 47,
+      "breakeven_1r_pct": 52.5,
+      "breakeven_2r_pct": 35.0,
+      "breakeven_3r_pct": 26.25,
+      "contracts_by_stop": {
+        "5": {
+          "contracts": 2,
+          "risk": 225.0
+        },
+        "10": {
+          "contracts": 1,
+          "risk": 212.5
+        },
+        "15": {
+          "contracts": 0,
+          "risk": 312.5
+        },
+        "20": {
+          "contracts": 0,
+          "risk": 412.5
+        },
+        "30": {
+          "contracts": 0,
+          "risk": 612.5
+        },
+        "50": {
+          "contracts": 0,
+          "risk": 1012.5
+        }
+      }
+    },
+    {
+      "symbol": "MNQ",
+      "name": "Micro E-mini Nasdaq 100",
+      "dollars_per_point": 2.0,
+      "tick_size": 0.25,
+      "dollars_per_tick": 0.5,
+      "round_trip_cost": 3.5,
+      "cost_in_r_pct": 1.4,
+      "stop_points_at_1_contract": 123.25,
+      "stop_ticks_at_1_contract": 493,
+      "breakeven_1r_pct": 50.7,
+      "breakeven_2r_pct": 33.8,
+      "breakeven_3r_pct": 25.35,
+      "contracts_by_stop": {
+        "5": {
+          "contracts": 18,
+          "risk": 243.0
+        },
+        "10": {
+          "contracts": 10,
+          "risk": 235.0
+        },
+        "15": {
+          "contracts": 7,
+          "risk": 234.5
+        },
+        "20": {
+          "contracts": 5,
+          "risk": 217.5
+        },
+        "30": {
+          "contracts": 3,
+          "risk": 190.5
+        },
+        "50": {
+          "contracts": 2,
+          "risk": 207.0
+        }
+      }
+    },
+    {
+      "symbol": "GC",
+      "name": "Gold",
+      "dollars_per_point": 100.0,
+      "tick_size": 0.1,
+      "dollars_per_tick": 10.0,
+      "round_trip_cost": 22.5,
+      "cost_in_r_pct": 9.0,
+      "stop_points_at_1_contract": 2.27,
+      "stop_ticks_at_1_contract": 22,
+      "breakeven_1r_pct": 54.5,
+      "breakeven_2r_pct": 36.33,
+      "breakeven_3r_pct": 27.25,
+      "contracts_by_stop": {
+        "5": {
+          "contracts": 0,
+          "risk": 522.5
+        },
+        "10": {
+          "contracts": 0,
+          "risk": 1022.5
+        },
+        "15": {
+          "contracts": 0,
+          "risk": 1522.5
+        },
+        "20": {
+          "contracts": 0,
+          "risk": 2022.5
+        },
+        "30": {
+          "contracts": 0,
+          "risk": 3022.5
+        },
+        "50": {
+          "contracts": 0,
+          "risk": 5022.5
+        }
+      }
+    },
+    {
+      "symbol": "MGC",
+      "name": "Micro Gold",
+      "dollars_per_point": 10.0,
+      "tick_size": 0.1,
+      "dollars_per_tick": 1.0,
+      "round_trip_cost": 4.5,
+      "cost_in_r_pct": 1.8,
+      "stop_points_at_1_contract": 24.55,
+      "stop_ticks_at_1_contract": 245,
+      "breakeven_1r_pct": 50.9,
+      "breakeven_2r_pct": 33.93,
+      "breakeven_3r_pct": 25.45,
+      "contracts_by_stop": {
+        "5": {
+          "contracts": 4,
+          "risk": 218.0
+        },
+        "10": {
+          "contracts": 2,
+          "risk": 209.0
+        },
+        "15": {
+          "contracts": 1,
+          "risk": 154.5
+        },
+        "20": {
+          "contracts": 1,
+          "risk": 204.5
+        },
+        "30": {
+          "contracts": 0,
+          "risk": 304.5
+        },
+        "50": {
+          "contracts": 0,
+          "risk": 504.5
+        }
+      }
+    }
+  ]
+}
